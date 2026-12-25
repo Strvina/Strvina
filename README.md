@@ -2,11 +2,11 @@
 
 AI inženjer i full-stack programer iz Niša. Pravim AI chatbotove, automatizacije i sajtove po meri za firme iz Srbije i regiona.
 
-- 🌐 Sajt i usluge: [nicic.dev](https://nicic.dev/sr)
-- 🤖 [AI chatbot za firme](https://nicic.dev/sr/usluge/ai-chatbot)
-- ⚙️ [Automatizacija poslovanja](https://nicic.dev/sr/usluge/automatizacija)
-- 💻 [Izrada sajta po meri](https://nicic.dev/sr/usluge/izrada-sajta)
-- 📬 [Kontakt](https://nicic.dev/sr/kontakt)
+- 🌐 Sajt i usluge: [nicic.dev](https://nicic.dev)
+- 🤖 [AI chatbot za firme](https://nicic.dev/usluge/ai-chatbot)
+- ⚙️ [Automatizacija poslovanja](https://nicic.dev/usluge/automatizacija)
+- 💻 [Izrada sajta po meri](https://nicic.dev/usluge/izrada-sajta)
+- 📬 [Kontakt](https://nicic.dev/kontakt)
 
 **Stack:** Next.js, TypeScript, Python, LLM / RAG, Vercel, Supabase
 
